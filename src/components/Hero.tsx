@@ -147,15 +147,17 @@ export function Hero() {
             spacing={4}
             flexWrap="wrap"
             gap={4}
+            w="100%"
             opacity={0}
             animation={`${fadeUp} 0.7s ease 0.55s forwards`}
           >
-            {/* Download CV */}
+            {/* View CV */}
             <Button
               as="a"
               href={cvFile}
               target="_blank"
               rel="noopener noreferrer"
+              w={{ base: "100%", sm: "auto" }}
               {...buttonStyles}
               bg={C.accent}
               color={C.bg}
@@ -168,9 +170,11 @@ export function Hero() {
               ↓ View CV
             </Button>
 
+            {/* Send Email */}
             <Button
               as="a"
               href={MAILTO_HREF}
+              w={{ base: "100%", sm: "auto" }}
               {...buttonStyles}
               bg={C.accent}
               color={C.bg}
