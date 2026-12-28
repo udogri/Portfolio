@@ -26,6 +26,7 @@ import OneByOne from "../assets/oneByOne.png";
 import CineScout from "../assets/CineScout.png";
 import FindIt from "../assets/FindIt.png";
 import Sadel from "../assets/Sadel.png";
+import AeroNerd from "../assets/AeroNerd.png";
 import Tapp from "../assets/Tapp.png";
 
 // ─── GitHub Icon ──────────────────────────────────────────────────────────────
@@ -114,6 +115,26 @@ const PROJECTS: Project[] = [
     image: OneByOne,
     year: "2024",
     role: "Lead Frontend Engineer",
+  },
+  {
+    index: "03",
+    title: "Aero Nerd",
+    shortDescription:
+      "Aero Nerd explores the engineering, technology, and science behind flight, offering accessible explanations of aircraft systems, aircraft classifications, and performance comparisons.",
+    fullDescription:
+      "Aero Nerd is an interactive aviation learning platform designed to make the fascinating world of aircraft more accessible. It breaks down how airplanes work, explores different aircraft types, explains aviation concepts, and provides side-by-side comparisons to help users understand the technology and engineering behind flight.",
+    highlights: [
+      "An educational platform that simplifies complex aviation concepts, making aircraft systems and flight principles easier to understand.",
+      "An organized exploration of different aircraft categories, specifications, capabilities, and their unique characteristics.",
+      " Incorporated aircraft comparisons to help users discover the differences between aircraft based on their design, performance, and intended applications.",
+      " An engaging and intuitive browsing experience that encourages curiosity and makes learning about aviation enjoyable.",
+    ],
+    tech: ["React", "TypeScript", "Chakra UI", "Node.js", "Vite", "Google AI Studio"],
+    links: { demo: "https://aeronerd.ai.studio/", github: "" },
+    featured: false,
+    image: AeroNerd,
+    year: "2026",
+    role: "Frontend Developer",
   },
   {
     index: "03",
